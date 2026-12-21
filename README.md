@@ -1,4 +1,10 @@
-# WhatsApp Zero
+<img src="Resources/Icon@2x.png" width="128" alt="WhatsApp-Zero ikonu">
+
+# WhatsApp-Zero
+
+![İOS](https://img.shields.io/badge/İOS-6%2B-black?logo=apple)
+![Diller](https://img.shields.io/badge/diller-English+7%20%7C%20T%C3%BCrk%C3%A7e-green)
+
 
 
 An unofficial, fully on-device **WhatsApp multi-device companion client** for old iPhones and iPod touches, written in Objective-C with Theos
