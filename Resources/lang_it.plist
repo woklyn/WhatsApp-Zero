@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ has been blocked.</key>
+	<string>%@ è stato bloccato.</string>
+	<key>1   Open WhatsApp on your phone
+2   Settings › Linked devices
+3   Link a device and scan the code</key>
+	<string>1   Apri WhatsApp sul telefono
+2   Impostazioni › Dispositivi collegati
+3   Collega un dispositivo e scansiona il codice</string>
+	<key>24 hours</key>
+	<string>24 ore</string>
+	<key>7 days</key>
+	<string>7 giorni</string>
+	<key>90 days</key>
+	<string>90 giorni</string>
+	<key>A screenshot of this screen was taken.</key>
+	<string>È stato acquisito uno screenshot di questa schermata.</string>
+	<key>About</key>
+	<string>Info</string>
+	<key>About WA for Legacy iOS</key>
+	<string>Info su WA for Legacy iOS</string>
+	<key>About and licenses</key>
+	<string>Info e licenze</string>
+	<key>Add to favorites</key>
+	<string>Aggiungi ai preferiti</string>
+	<key>Add to my stickers</key>
+	<string>Aggiungi ai miei sticker</string>
+	<key>Added to favorites</key>
+	<string>Aggiunto ai preferiti</string>
+	<key>Added to your stickers</key>
+	<string>Aggiunto ai tuoi sticker</string>
+	<key>Agree and Continue</key>
+	<string>Accetta e continua</string>
+	<key>All</key>
+	<string>Tutte</string>
+	<key>All Media</key>
+	<string>Tutti i media</string>
+	<key>Almost there. Probably. Maybe.</key>
+	<string>Quasi fatto. Forse. Magari.</string>
+	<key>Always allow</key>
+	<string>Consenti sempre</string>
+	<key>Answer</key>
+	<string>Rispondi</string>
+	<key>Archive</key>
+	<string>Archivia</string>
+	<key>Archived</key>
+	<string>Archiviate</string>
+	<key>Archived Chats (%ld)</key>
+	<string>Chat archiviate (%ld)</string>
+	<key>Are you sure you want to disconnect?</key>
+	<string>Vuoi davvero disconnetterti?</string>
+	<key>Audio call</key>
+	<string>Chiamata vocale</string>
+	<key>Back</key>
+	<string>Indietro</string>
+	<key>Back to Chats</key>
+	<string>Torna alle chat</string>
+	<key>Best</key>
+	<string>Record</string>
+	<key>Bit RSV inattesi.</key>
+	<string>Bit RSV inattesi.</string>
+	<key>Block</key>
+	<string>Blocca</string>
+	<key>Bounce the ball, break the wall</key>
+	<string>Fai rimbalzare la palla, rompi il muro</string>
+	<key>Bribing the packets to hurry up...</key>
+	<string>Corrompo i pacchetti perché si sbrighino...</string>
+	<key>Build 38 – calls and release</key>
+	<string>Build 38 – chiamate e rilascio</string>
+	<key>Built with Claude, the AI assistant by Anthropic, which designed and wrote this project.</key>
+	<string>Realizzato con Claude, l’assistente AI di Anthropic, che ha progettato e scritto questo progetto.</string>
+	<key>Call</key>
+	<string>Chiama</string>
+	<key>Call sound</key>
+	<string>Suono chiamata</string>
+	<key>Call test: ask caller for Opus (capability f7)</key>
+	<string>Test chiamate: chiedi Opus al chiamante (capability f7)</string>
+	<key>Calling...</key>
+	<string>Chiamata in corso...</string>
+	<key>Calls</key>
+	<string>Chiamate</string>
+	<key>Calls: detailed log of the incoming call, notification “call from …” in the background and missed calls noted in the chat.</key>
+	<string>Chiamate: registro dettagliato della chiamata in arrivo, notifica “chiamata da …” in background e chiamate perse segnate nella chat.</string>
+	<key>Camera</key>
+	<string>Fotocamera</string>
+	<key>Camera not available on this device.</key>
+	<string>Fotocamera non disponibile su questo dispositivo.</string>
+	<key>Camera off</key>
+	<string>Fotocamera off</string>
+	<key>Camera on</key>
+	<string>Fotocamera attiva</string>
+	<key>Cancel</key>
+	<string>Annulla</string>
+	<key>Change languages</key>
+	<string>Cambia lingue</string>
+	<key>Chats</key>
+	<string>Chat</string>
+	<key>Chiamata in arrivo</key>
+	<string>Chiamata in arrivo</string>
+	<key>Circle</key>
+	<string>Cerchio</string>
+	<key>Clear</key>
+	<string>Svuota</string>
+	<key>Close</key>
+	<string>Chiudi</string>
+	<key>Connected</key>
+	<string>Connesso</string>
+	<key>Contact</key>
+	<string>Contatto</string>
+	<key>Copy</key>
+	<string>Copia</string>
+	<key>Could not create the sticker.</key>
+	<string>Impossibile creare lo sticker.</string>
+	<key>Could not open Maps.</key>
+	<string>Impossibile aprire Mappe.</string>
+	<key>Could not open the camera.</key>
+	<string>Impossibile aprire la fotocamera.</string>
+	<key>Counting every last emoji, one by one...</key>
+	<string>Conto ogni emoji, uno per uno...</string>
+	<key>Create sticker</key>
+	<string>Crea sticker</string>
+	<key>Create your own sticker</key>
+	<string>Crea il tuo sticker</string>
+	<key>Customize reaction bar</key>
+	<string>Personalizza la barra delle reazioni</string>
+	<key>Dati cifrati di lunghezza non valida.</key>
+	<string>Dati cifrati di lunghezza non valida.</string>
+	<key>Decline</key>
+	<string>Rifiuta</string>
+	<key>Delete</key>
+	<string>Elimina</string>
+	<key>Delete Chat</key>
+	<string>Elimina chat</string>
+	<key>Delete media of %@?</key>
+	<string>Eliminare i media di %@?</string>
+	<key>Detect language</key>
+	<string>Rileva lingua</string>
+	<key>Disappearing messages</key>
+	<string>Messaggi effimeri</string>
+	<key>Disappearing messages turned off.</key>
+	<string>Messaggi effimeri disattivati.</string>
+	<key>Disappearing messages: %@.</key>
+	<string>Messaggi effimeri: %@.</string>
+	<key>Disconnect</key>
+	<string>Disconnetti</string>
+	<key>Disconnected</key>
+	<string>Non connesso</string>
+	<key>Done</key>
+	<string>Fine</string>
+	<key>Downloading…</key>
+	<string>Download…</string>
+	<key>Eat, don't hit yourself</key>
+	<string>Mangia, non scontrarti</string>
+	<key>Edit</key>
+	<string>Modifica</string>
+	<key>End</key>
+	<string>Fine</string>
+	<key>Errore di lettura: %@</key>
+	<string>Errore di lettura: %@</string>
+	<key>Errore di rete.</key>
+	<string>Errore di rete.</string>
+	<key>Errore di rete: %@</key>
+	<string>Errore di rete: %@</string>
+	<key>Errore di scrittura: %@</key>
+	<string>Errore di scrittura: %@</string>
+	<key>Esegui test</key>
+	<string>Esegui test</string>
+	<key>Favorites</key>
+	<string>Preferiti</string>
+	<key>Firma HMAC dell'account non valida (QR non corrispondente).</key>
+	<string>Firma HMAC dell'account non valida (QR non corrispondente).</string>
+	<key>Flip</key>
+	<string>Inverti</string>
+	<key>Flip the cards, find the match</key>
+	<string>Gira le carte, trova la coppia</string>
+	<key>Forward</key>
+	<string>Inoltra</string>
+	<key>Frame dati durante un messaggio frammentato.</key>
+	<string>Frame dati durante un messaggio frammentato.</string>
+	<key>Frame del server mascherato.</key>
+	<string>Frame del server mascherato.</string>
+	<key>Frame di chiusura non valido.</key>
+	<string>Frame di chiusura non valido.</string>
+	<key>Frame di continuazione inatteso.</key>
+	<string>Frame di continuazione inatteso.</string>
+	<key>Frame di controllo non valido.</key>
+	<string>Frame di controllo non valido.</string>
+	<key>Frame di testo non UTF-8.</key>
+	<string>Frame di testo non UTF-8.</string>
+	<key>From</key>
+	<string>Da</string>
+	<key>Game over</key>
+	<string>Partita finita</string>
+	<key>Generatore casuale non disponibile.</key>
+	<string>Generatore casuale non disponibile.</string>
+	<key>Group</key>
+	<string>Gruppo</string>
+	<key>Groups</key>
+	<string>Gruppi</string>
+	<key>Hide in app switcher</key>
+	<string>Nascondi nel selettore app</string>
+	<key>Hide while recording / mirroring</key>
+	<string>Nascondi durante registrazione / mirroring</string>
+	<key>Identità del dispositivo incompleta.</key>
+	<string>Identità del dispositivo incompleta.</string>
+	<key>Il server ha attivato estensioni WebSocket non richieste.</key>
+	<string>Il server ha attivato estensioni WebSocket non richieste.</string>
+	<key>Il server ha chiuso la connessione (codice %ld%@%@).</key>
+	<string>Il server ha chiuso la connessione (codice %ld%@%@).</string>
+	<key>Impossibile creare gli stream di rete.</key>
+	<string>Impossibile creare gli stream di rete.</string>
+	<key>Incoming %@</key>
+	<string>%@ in entrata</string>
+	<key>Incoming WhatsApp call</key>
+	<string>Chiamata WhatsApp in arrivo</string>
+	<key>Incoming video call</key>
+	<string>Videochiamata in arrivo</string>
+	<key>Location</key>
+	<string>Posizione</string>
+	<key>Lunghezza frame non valida.</key>
+	<string>Lunghezza frame non valida.</string>
+	<key>MAC del media non valido (chiave o file errati)</key>
+	<string>MAC del media non valido (chiave o file errati)</string>
+	<key>Made by AndyOldTech
+
+Client WhatsApp nativo per iOS 6.</key>
+	<string>Creato da AndyOldTech
+
+Client WhatsApp nativo per iOS 6.</string>
+	<key>Manage</key>
+	<string>Gestisci</string>
+	<key>Media by chat</key>
+	<string>Media per chat</string>
+	<key>Message</key>
+	<string>Messaggio</string>
+	<key>Messaggio troppo grande.</key>
+	<string>Messaggio troppo grande.</string>
+	<key>Mini games</key>
+	<string>Minigiochi</string>
+	<key>Missed %@</key>
+	<string>%@ persa</string>
+	<key>Mute</key>
+	<string>Silenzia</string>
+	<key>My ringtone…</key>
+	<string>La mia suoneria…</string>
+	<key>Nessuna emoji recente</key>
+	<string>Nessuna emoji recente</string>
+	<key>New Chat</key>
+	<string>Nuova chat</string>
+	<key>New Group</key>
+	<string>Nuovo gruppo</string>
+	<key>New app identifier, new welcome text and an About and licenses screen. After this update you must scan the QR code again.</key>
+	<string>Nuovo identificativo dell’app, nuovo testo di benvenuto e schermata Info e licenze. Dopo questo aggiornamento devi scansionare di nuovo il QR.</string>
+	<key>No recent calls.
+Start one from the phone or video buttons at the top of a chat.</key>
+	<string>Nessuna chiamata recente.
+Avviane una dai pulsanti telefono o video in alto in una chat.</string>
+	<key>Off</key>
+	<string>No</string>
+	<key>Opcode WebSocket sconosciuto.</key>
+	<string>Opcode WebSocket sconosciuto.</string>
+	<key>Open WhatsApp on your phone, go to Settings &gt; Linked devices, tap Link a device, then point your phone at this screen to scan the code.</key>
+	<string>Apri WhatsApp sul telefono, vai in Impostazioni &gt; Dispositivi collegati, tocca Collega un dispositivo e inquadra questo schermo con il telefono per scansionare il codice.</string>
+	<key>Open-source components</key>
+	<string>Componenti open source</string>
+	<key>Outgoing %@</key>
+	<string>%@ in uscita</string>
+	<key>Photo</key>
+	<string>Foto</string>
+	<key>Photo or video (view once)</key>
+	<string>Foto o video (visualizza una volta)</string>
+	<key>Pick 6 emojis one by one. They become your reaction bar.</key>
+	<string>Scegli 6 emoji una alla volta: diventano la tua barra delle reazioni.</string>
+	<key>Pin message</key>
+	<string>Fissa messaggio</string>
+	<key>Play a mini game while you wait ›</key>
+	<string>Gioca a un minigioco nell'attesa ›</string>
+	<key>Played when someone calls you while the app is in the background.</key>
+	<string>Riprodotto quando qualcuno ti chiama con l'app in background.</string>
+	<key>Poll</key>
+	<string>Sondaggio</string>
+	<key>Premi "Esegui test": verifica TLS 1.2, WebSocket e handshake Noise con i server WhatsApp.
+</key>
+	<string>Premi "Esegui test": verifica TLS 1.2, WebSocket e handshake Noise con i server WhatsApp.
+</string>
+	<key>Profile</key>
+	<string>Profilo</string>
+	<key>React with any emoji</key>
+	<string>Reagisci con qualsiasi emoji</string>
+	<key>React...</key>
+	<string>Reagisci...</string>
+	<key>Recent</key>
+	<string>Recenti</string>
+	<key>Remove from favorites</key>
+	<string>Rimuovi dai preferiti</string>
+	<key>Remove my reaction</key>
+	<string>Rimuovi la mia reazione</string>
+	<key>Removed from favorites</key>
+	<string>Rimosso dai preferiti</string>
+	<key>Reply</key>
+	<string>Rispondi</string>
+	<key>Ringtone in the app</key>
+	<string>Suoneria nell'app</string>
+	<key>Rispondi</key>
+	<string>Rispondi</string>
+	<key>Risposta HTTP non valida.</key>
+	<string>Risposta HTTP non valida.</string>
+	<key>Rounded corners</key>
+	<string>Angoli arrotondati</string>
+	<key>Save</key>
+	<string>Salva</string>
+	<key>Scan QR</key>
+	<string>Scansiona QR</string>
+	<key>Score</key>
+	<string>Punteggio</string>
+	<key>Screen</key>
+	<string>Schermo</string>
+	<key>Screenshot notice</key>
+	<string>Avviso screenshot</string>
+	<key>Search</key>
+	<string>Cerca</string>
+	<key>Settings</key>
+	<string>Impostazioni</string>
+	<key>Signing In...</key>
+	<string>Accesso in corso...</string>
+	<key>Silent sound: leave other apps alone</key>
+	<string>Suono silenzioso: non disturbare le altre app</string>
+	<key>Sounds</key>
+	<string>Suoni</string>
+	<key>Sounds in the app</key>
+	<string>Suoni nell'app</string>
+	<key>Speaker</key>
+	<string>Vivavoce</string>
+	<key>Speaker on</key>
+	<string>Vivavoce attivo</string>
+	<key>Special thanks to Gabriele N., who tested the app on his own iPhone 4S.</key>
+	<string>Un ringraziamento speciale a Gabriele N., che ha provato l’app sul suo iPhone 4S.</string>
+	<key>Square</key>
+	<string>Quadrato</string>
+	<key>Status</key>
+	<string>Stati</string>
+	<key>Sticker</key>
+	<string>Sticker</string>
+	<key>Sticker created</key>
+	<string>Sticker creato</string>
+	<key>Sticker created (%lu KB). Tap it to send.</key>
+	<string>Sticker creato (%lu KB). Toccalo per inviarlo.</string>
+	<key>Sticker file not available</key>
+	<string>File sticker non disponibile</string>
+	<key>Sticker shape</key>
+	<string>Forma dello sticker</string>
+	<key>Stretch your legs, we've got this.</key>
+	<string>Sgranchisci le gambe, ci pensiamo noi.</string>
+	<key>Swipe to merge the tiles</key>
+	<string>Scorri per unire le tessere</string>
+	<key>Sync</key>
+	<string>Sincronizza</string>
+	<key>Syncing Server...</key>
+	<string>Sincronizzazione server...</string>
+	<key>Syncing the server... a coffee break wouldn't hurt?</key>
+	<string>Sincronizzo il server... una pausa caffè non farebbe male?</string>
+	<key>Tap a sticker in a chat or hold one here to add it to your favorites.</key>
+	<string>Tocca uno sticker in chat o tienilo premuto qui per aggiungerlo ai preferiti.</string>
+	<key>Tap to fly</key>
+	<string>Tocca per volare</string>
+	<key>Tap to fly through the pipes</key>
+	<string>Tocca per volare tra i tubi</string>
+	<key>Tap to launch the ball</key>
+	<string>Tocca per lanciare la palla</string>
+	<key>Tap to play again</key>
+	<string>Tocca per rigiocare</string>
+	<key>Tap “Agree and Continue” to accept the WhatsApp Terms of Service and link this device to your account.</key>
+	<string>Tocca “Accetta e continua” per accettare i Termini di servizio di WhatsApp e collegare questo dispositivo al tuo account.</string>
+	<key>Tap “Agree and Continue” to link this device to your WhatsApp account. WhatsApp Zero is an unofficial app, not affiliated with WhatsApp or Meta.</key>
+	<string>Tocca “Accetta e continua” per collegare questo dispositivo al tuo account WhatsApp. WhatsApp Zero è un’app non ufficiale, non affiliata a WhatsApp o Meta.</string>
+	<key>Teaching the server your contacts' names...</key>
+	<string>Insegno al server i nomi dei tuoi contatti...</string>
+	<key>The author of this app, AndyOldTech, is not responsible for anything: you use WhatsApp Zero entirely at your own risk. It is provided "as is", without warranty of any kind, and the author is not liable for any damage, data loss, account restriction or ban, or any other consequence arising from its use.</key>
+	<string>L’autore di questa app, AndyOldTech, non è responsabile di nulla: usi WhatsApp Zero interamente a tuo rischio. È fornita “così com’è”, senza garanzie di alcun tipo, e l’autore non risponde di danni, perdita di dati, limitazioni o blocchi dell’account né di qualsiasi altra conseguenza derivante dal suo uso.</string>
+	<key>The photo is still downloading.</key>
+	<string>La foto è ancora in download.</string>
+	<key>This message is not compatible with this WhatsApp version.</key>
+	<string>Questo messaggio non è compatibile con questa versione di WhatsApp.</string>
+	<key>This number is not in your contacts.</key>
+	<string>Questo numero non è nei tuoi contatti.</string>
+	<key>This voice message has not been downloaded.</key>
+	<string>Questo messaggio vocale non è stato scaricato.</string>
+	<key>Timeout della connessione.</key>
+	<string>Timeout della connessione.</string>
+	<key>To</key>
+	<string>A</string>
+	<key>Translate</key>
+	<string>Traduci</string>
+	<key>Translate once</key>
+	<string>Traduci una volta</string>
+	<key>Translation</key>
+	<string>Traduzione</string>
+	<key>Translation languages</key>
+	<string>Lingue di traduzione</string>
+	<key>Unarchive</key>
+	<string>Ripristina dall'archivio</string>
+	<key>Unmute</key>
+	<string>Riattiva audio</string>
+	<key>Unpin message</key>
+	<string>Rimuovi dai fissati</string>
+	<key>Unpinned</key>
+	<string>Rimosso dai fissati</string>
+	<key>Unread</key>
+	<string>Non lette</string>
+	<key>Unsupported message</key>
+	<string>Messaggio non supportato</string>
+	<key>Upgrade WebSocket rifiutato dal server (%@).</key>
+	<string>Upgrade WebSocket rifiutato dal server (%@).</string>
+	<key>Video call</key>
+	<string>Videochiamata</string>
+	<key>Videochiamata in arrivo</key>
+	<string>Videochiamata in arrivo</string>
+	<key>View once</key>
+	<string>Visualizza una volta</string>
+	<key>View once • sent</key>
+	<string>Visualizza una volta • inviato</string>
+	<key>View once • tap to open</key>
+	<string>Visualizza una volta • tocca per aprire</string>
+	<key>View-once media cannot be opened again.</key>
+	<string>Il contenuto visualizzabile una volta non può essere riaperto.</string>
+	<key>Voice call</key>
+	<string>Chiamata vocale</string>
+	<key>Voice message</key>
+	<string>Messaggio vocale</string>
+	<key>Welcome to WhatsApp</key>
+	<string>Benvenuto in WhatsApp</string>
+	<key>WhatsApp Zero is an unofficial app. It is not affiliated with, endorsed by or connected to WhatsApp LLC or Meta Platforms, Inc. WhatsApp is a trademark of its owners. Using unofficial apps may go against the WhatsApp Terms of Service and your account could be limited: use it at your own risk.</key>
+	<string>WhatsApp Zero è un’app non ufficiale. Non è affiliata, approvata o collegata a WhatsApp LLC o Meta Platforms, Inc. WhatsApp è un marchio dei rispettivi proprietari. L’uso di app non ufficiali può violare i Termini di servizio di WhatsApp e il tuo account potrebbe essere limitato: usala a tuo rischio.</string>
+	<key>Yesterday</key>
+	<string>Ieri</string>
+	<key>You</key>
+	<string>Tu</string>
+	<key>Your messages and encryption keys stay on this device and are sent only to WhatsApp’s servers. The connection log never leaves the device unless you copy and share it yourself.</key>
+	<string>I tuoi messaggi e le chiavi di cifratura restano su questo dispositivo e vengono inviati solo ai server di WhatsApp. Il registro di connessione non lascia mai il dispositivo, a meno che tu non lo copi e lo condivida.</string>
+	<key>Your messages are packing their bags...</key>
+	<string>I tuoi messaggi stanno facendo le valigie...</string>
+	<key>[Sondaggio] %@</key>
+	<string>[Sondaggio] %@</string>
+	<key>download fallito (%@): %@</key>
+	<string>download fallito (%@): %@</string>
+	<key>nessun indirizzo di download</key>
+	<string>nessun indirizzo di download</string>
+	<key>rete</key>
+	<string>rete</string>
+	<key>slide to answer ▶</key>
+	<string>scorri per rispondere ▶</string>
+	<key>tap here for contact info</key>
+	<string>tocca qui per info contatto</string>
+	<key>upload fallito: %@</key>
+	<string>upload fallito: %@</string>
+	<key>upload: risposta del server non valida</key>
+	<string>upload: risposta del server non valida</string>
+	<key>①  Opened</key>
+	<string>①  Aperto</string>
+	<key>①  Photo</key>
+	<string>①  Foto</string>
+	<key>①  Video</key>
+	<string>①  Video</string>
+	<key>Keypad</key>
+	<string>tastierino</string>
+	<key>Add</key>
+	<string>aggiungi</string>
+	<key>Hold</key>
+	<string>attesa</string>
+	<key>Contacts</key>
+	<string>contatti</string>
+	<key>End-to-end encrypted</key>
+	<string>Crittografia end-to-end</string>
+	<key>Video</key>
+	<string>Video</string>
+	<key>More</key>
+	<string>Altro</string>
+	<key>Share</key>
+	<string>Condividi</string>
+	<key>Chiamata non riuscita: %@</key>
+	<string>Chiamata non riuscita: %@</string>
+</dict>
+</plist>
